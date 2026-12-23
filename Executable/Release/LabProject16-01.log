@@ -1,0 +1,20 @@
+﻿  compilation object save succeeded; see C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\x64\Release\Shaders.cso
+  Camera.cpp
+  CGameFramework.cpp
+C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\CGameFramework.cpp(393,71): warning C4244: '인수': 'WPARAM'에서 'DWORD'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\CGameFramework.cpp(384,3): warning C4065: switch문에 'default'가 있으나 'case' 레이블이 없습니다.
+  GameObject.cpp
+  LabProject16-01.cpp
+  Mesh.cpp
+C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\Mesh.cpp(150,21): warning C4018: '<': signed 또는 unsigned가 일치하지 않습니다.
+  Player.cpp
+  Scene.cpp
+C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\Scene.cpp(219,3): warning C4065: switch문에 'default'가 있으나 'case' 레이블이 없습니다.
+  Shader.cpp
+  stdafx.cpp
+  Timer.cpp
+  코드를 생성하고 있습니다.
+  Previous IPDB not found, fall back to full compilation.
+  All 580 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  코드를 생성했습니다.
+  LabProject16-01.vcxproj -> C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\x64\Release\LabProject16-01.exe

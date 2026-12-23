@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\x64\Release\LabProject16-01.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제02번\LabProject16-01\x64\Release\Shaders.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>
